@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- Source for assets/og-image.png (1200x630). Re-render with headless Chrome:
+     chrome --headless=new --window-size=1200,630 --screenshot=assets/og-image.png design/og-image.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  html, body { width: 1200px; height: 630px; margin: 0; overflow: hidden; }
+  body {
+    position: relative;
+    background:
+      radial-gradient(circle at 80% 70%, rgba(145, 218, 253, 0.22), transparent 45%),
+      var(--void);
+  }
+  .og-logo { position: absolute; left: 80px; top: 64px; height: 52px; width: auto; }
+  .og-copy { position: absolute; left: 80px; top: 180px; width: 640px; }
+  .og-copy h1 { font-size: 88px; line-height: 1.02; }
+  .og-copy p { margin-top: 28px; font-size: 28px; color: var(--haze); white-space: nowrap; }
+  .og-somi {
+    position: absolute; right: 70px; bottom: -20px; height: 600px; width: auto;
+    filter: drop-shadow(0 0 30px rgba(145, 218, 253, 0.35));
+  }
+  .og-bubble { position: absolute; right: 300px; top: 110px; font-size: 22px; max-width: 290px; }
+</style>
+</head>
+<body>
+  <img class="og-logo" src="../assets/logo.png" alt="">
+  <div class="og-copy">
+    <h1>Your Mac just got a sidekick.</h1>
+    <p>A desktop companion for macOS. Join the waitlist.</p>
+  </div>
+  <p class="bubble bubble-somi og-bubble">Bio quiz on Friday. Want it on your calendar?</p>
+  <img class="og-somi" src="../assets/somi.png" alt="">
+</body>
+</html>
