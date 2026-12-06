@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Somi: a desktop companion for your Mac</title>
+  <meta name="description" content="Somi lives on your Mac's desktop. Talk or type, and it hands the work to the right AI assistant and answers in one reply. In private testing. Join the waitlist.">
+  <meta name="theme-color" content="#04070e">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/oxanium-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a href="/" class="brand"><img src="assets/logo.png" alt="Somi" width="369" height="112"></a>
+    <nav aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="button button-small" href="#waitlist">Join the waitlist</a>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Your Mac just got a sidekick.</h1>
+        <p class="lede">Somi lives on your desktop. Type or talk to it, and it hands the job to the right AI assistant, then tells you how it went in one reply.</p>
+        <a class="button" href="#waitlist">Join the waitlist</a>
+        <p class="fine">For macOS. In private testing, not out yet.</p>
+      </div>
+
+      <figure class="desk">
+        <figcaption class="visually-hidden">An example: you ask Somi about a midterm, and it finds the date and adds it to your calendar.</figcaption>
+        <div class="desk-bar" aria-hidden="true">
+          <span>Fri 9:41 AM</span>
+          <img src="assets/mark.png" alt="" width="20" height="21">
+        </div>
+        <div class="desk-chat">
+          <p class="bubble bubble-you step-1">When's my Bio midterm? Put it on my calendar.</p>
+          <p class="bubble bubble-somi typing step-2" aria-hidden="true"><span></span><span></span><span></span></p>
+          <p class="bubble bubble-somi step-3">Dec 12 at 2 PM, says your course site. It's on your calendar now. Go study.</p>
+        </div>
+        <img class="somi" src="assets/somi.png" alt="Somi, a cartoon character with ice-blue hair" width="506" height="960">
+      </figure>
+    </section>
+
+    <section class="section" id="how" aria-labelledby="how-title">
+      <h2 id="how-title">How it works</h2>
+      <div class="how">
+        <ol class="steps">
+          <li>
+            <h3>Say it</h3>
+            <p>Type, hold the push-to-talk key, or say "Hey Somi" if you've turned the wake word on.</p>
+          </li>
+          <li>
+            <h3>Somi hands it off</h3>
+            <p>Research, calendar, email or your course sites: Somi picks the right AI assistant for each part. You never get asked "which one?"</p>
+          </li>
+          <li>
+            <h3>You get one reply</h3>
+            <p>Everything comes back as one short answer, in whatever language you spoke.</p>
+          </li>
+        </ol>
+
+        <svg class="orbit" viewBox="-30 0 460 400" role="img" aria-labelledby="orbit-title">
+          <title id="orbit-title">Somi in the middle, sending tasks out to three kinds of AI assistant: research, calendar and email, and course sites.</title>
+          <circle class="orbit-ring" cx="200" cy="210" r="150"/>
+          <line class="orbit-line" x1="200" y1="210" x2="200" y2="60"/>
+          <line class="orbit-line" x1="200" y1="210" x2="70" y2="285"/>
+          <line class="orbit-line" x1="200" y1="210" x2="330" y2="285"/>
+          <circle class="orbit-node" cx="200" cy="60" r="30"/>
+          <circle class="orbit-node" cx="70" cy="285" r="30"/>
+          <circle class="orbit-node" cx="330" cy="285" r="30"/>
+          <circle class="orbit-core" cx="200" cy="210" r="62"/>
+          <text class="orbit-core-label" x="200" y="217">Somi</text>
+          <text class="orbit-label" x="200" y="18" text-anchor="middle">Research</text>
+          <text class="orbit-label" x="55" y="385" text-anchor="middle">Course sites</text>
+          <text class="orbit-label" x="345" y="385" text-anchor="middle">Calendar &amp; email</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">What Somi does</h2>
+
+      <div class="feature">
+        <div class="feature-copy">
+          <h3>Heads-ups from your course sites</h3>
+          <p>When a course site posts a quiz, an exam or a deadline, Somi tells you in a speech bubble and offers to put it on your calendar.</p>
+        </div>
+        <div class="exchange">
+          <p class="bubble bubble-alert">Heads up: Chem just posted a quiz for Thursday. Want it on your calendar?</p>
+          <p class="bubble bubble-you">Yes please</p>
+          <p class="bubble bubble-somi">Added. Thursday, 9 AM.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-copy">
+          <h3>Focus guard</h3>
+          <p>Set a daily limit for the sites that eat your afternoon. Somi nags you first. If you keep going, it puts up a blocking screen.</p>
+        </div>
+        <div class="exchange">
+          <p class="bubble bubble-alert">That's your 30 minutes of video sites for today. Tab #47 can wait.</p>
+          <p class="bubble bubble-you">Five more minutes</p>
+          <p class="bubble bubble-alert">You said that yesterday. Blocking screen in 2 minutes.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-copy">
+          <h3>Routines</h3>
+          <p>One phrase runs several steps. Somi brings back one combined summary instead of five separate answers.</p>
+        </div>
+        <div class="exchange">
+          <p class="bubble bubble-you">Update me on today</p>
+          <p class="bubble bubble-somi">Two classes, a Bio problem set due at 11 PM, and 3 new emails. One is from your TA, so maybe read that one.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-copy">
+          <h3>Talk to it</h3>
+          <p>Push-to-talk, an optional "Hey Somi" wake word, and spoken replies. Speak any language and Somi answers in the same one.</p>
+        </div>
+        <div class="exchange">
+          <p class="bubble bubble-you" lang="es"><svg class="mic" viewBox="0 0 16 16" role="img" aria-label="Said out loud:"><path d="M8 10a2.5 2.5 0 0 0 2.5-2.5v-4a2.5 2.5 0 0 0-5 0v4A2.5 2.5 0 0 0 8 10Zm4.5-2.5a.75.75 0 0 0-1.5 0 3 3 0 0 1-6 0 .75.75 0 0 0-1.5 0 4.5 4.5 0 0 0 3.75 4.44V14h1.5v-2.06A4.5 4.5 0 0 0 12.5 7.5Z"/></svg>Hey Somi, ¿qué tengo hoy?</p>
+          <p class="bubble bubble-somi" lang="es">Dos clases y un quiz de Bio el jueves. Nada más. Disfruta.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-copy">
+          <h3>Opens things for you</h3>
+          <p>Any app on your Mac, a private browser window, or one of your music playlists.</p>
+        </div>
+        <div class="exchange">
+          <p class="bubble bubble-you">Open my study playlist and a private window</p>
+          <p class="bubble bubble-somi">Both open. Phone goes face down now.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="trust-title">
+      <h2 id="trust-title">Bold, not reckless</h2>
+      <div class="trust">
+        <div>
+          <h3>It asks first</h3>
+          <p>Before Somi posts, sends or spends anything, it checks with you. If it isn't sure something went through, it finds out instead of doing it twice.</p>
+          <p class="bubble bubble-somi">This email goes to your whole project group. Send it?</p>
+        </div>
+        <div>
+          <h3>It runs on your Mac</h3>
+          <p>Somi is a Mac app, and your keys are stored in the macOS Keychain. When a task needs an AI assistant, Somi sends that assistant your request.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Can I get Somi now?</summary>
+          <p>Not yet. Somi is in private testing. Join the waitlist and we'll email you when there's news.</p>
+        </details>
+        <details>
+          <summary>Which computers does it run on?</summary>
+          <p>Macs only. Somi is a macOS app.</p>
+        </details>
+        <details>
+          <summary>Is it always listening?</summary>
+          <p>Only if you want it to be. The "Hey Somi" wake word is optional. Without it, Somi listens only while you hold the push-to-talk key.</p>
+        </details>
+        <details>
+          <summary>What languages does it speak?</summary>
+          <p>Talk to Somi in your language and it replies in the same one.</p>
+        </details>
+        <details>
+          <summary>Will it do things without asking?</summary>
+          <p>Not the important ones. Somi asks before it posts, sends or spends anything.</p>
+        </details>
+        <details>
+          <summary>What happens after I join the waitlist?</summary>
+          <p>We'll email you about Somi, and that's it. See the privacy note under the form.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="waitlist" id="waitlist" aria-labelledby="waitlist-title">
+      <h2 id="waitlist-title">Get on the list</h2>
+      <p>Somi isn't out yet. Leave your email and you'll hear from us when it's ready.</p>
+      <form name="waitlist" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+        <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
+        <label for="email">Your email</label>
+        <div class="field">
+          <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@school.edu" aria-describedby="privacy">
+          <button class="button button-dark" type="submit">Join the waitlist</button>
+        </div>
+        <p class="privacy" id="privacy">We'll only use your email to tell you about Somi. It's stored with Netlify, our form provider. Want off the list? Reply to any email from us and we'll delete your address.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Somyun. Somi is a macOS app in private testing.</p>
+  </footer>
+</body>
+</html>
