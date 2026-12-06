@@ -7,3 +7,6 @@
 # Locally installed Claude Code skills (only ponytail is shared)
 .claude/skills/*
 !.claude/skills/ponytail/
+
+# Internal project notes (repo is public)
+docs/
