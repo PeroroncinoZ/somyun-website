@@ -3,222 +3,342 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Somi: a desktop companion for your Mac</title>
-  <meta name="description" content="Somi lives on your Mac's desktop. Talk or type, and it hands the work to the right AI assistant and answers in one reply. In private testing. Join the waitlist.">
+  <title>Somi by Somyun: one desktop companion for all your AI agents</title>
+  <meta name="description" content="Somi lives on your Mac and runs the AI agents you already use, like Muse and Instinct. Ask once: Somi splits the job, hands each part to the right agent, checks the results and tells you when it's done. In private testing.">
   <link rel="canonical" href="https://somyunai.com/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://somyunai.com/">
-  <meta property="og:site_name" content="Somi">
-  <meta property="og:title" content="Somi: a desktop companion for your Mac">
-  <meta property="og:description" content="Somi lives on your Mac's desktop. Talk or type, and it hands the work to the right AI assistant and answers in one reply. Join the waitlist.">
+  <meta property="og:site_name" content="Somyun">
+  <meta property="og:title" content="Somi by Somyun: one desktop companion for all your AI agents">
+  <meta property="og:description" content="Ask once. Somi hands each part of the job to the right AI agent, checks the results and tells you when it's done. Join the waitlist.">
   <meta property="og:image" content="https://somyunai.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Somi, a cartoon character with ice-blue hair, next to the words: Your Mac just got a sidekick.">
+  <meta property="og:image:alt" content="Somi, a cartoon character with ice-blue hair, next to the words: One companion. All your AI agents.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#04070e">
+  <meta name="theme-color" content="#f7f7f5">
   <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/oxanium-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/bebas-neue-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist-mono-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <a href="/" class="brand"><img src="assets/logo.png" alt="Somi" width="369" height="112"></a>
+    <a href="/" class="brand" aria-label="Somyun, home">Somyun</a>
     <nav aria-label="Main">
       <a href="#how">How it works</a>
-      <a href="#features">Features</a>
+      <a href="#agents">Agents</a>
+      <a href="#safety">Safety</a>
       <a href="#faq">FAQ</a>
     </nav>
     <a class="button button-small" href="#waitlist">Join the waitlist</a>
   </header>
 
   <main id="main">
+    <!-- Hero -->
     <section class="hero">
       <div class="hero-copy">
-        <h1>Your Mac just got a sidekick.</h1>
-        <p class="lede">Somi lives on your desktop. Type or talk to it, and it hands the job to the right AI assistant, then tells you how it went in one reply.</p>
-        <a class="button" href="#waitlist">Join the waitlist</a>
-        <p class="fine">For macOS. In private testing, not out yet.</p>
+        <p class="label">Somi · for macOS · in private testing</p>
+        <h1>One companion.<br>All your AI agents.</h1>
+        <p class="lede">Somi lives on your Mac's desktop and runs the AI agents you already use, like Muse and Instinct. Ask once. Somi splits the job, hands each part to the right agent, checks what comes back and tells you when it's done.</p>
+        <div class="actions">
+          <a class="button" href="#waitlist">Join the waitlist</a>
+          <a class="button button-ghost" href="#how">See how it works</a>
+        </div>
       </div>
 
-      <figure class="desk">
-        <figcaption class="visually-hidden">An example: you ask Somi about a midterm, and it finds the date and adds it to your calendar.</figcaption>
-        <div class="desk-bar" aria-hidden="true">
-          <span>Fri 9:41 AM</span>
-          <img src="assets/mark.png" alt="" width="20" height="21">
+      <div class="stage">
+        <div class="panel" aria-hidden="true">
+          <span class="sfx">On it!</span>
+          <img class="somi" src="assets/somi.png" alt="" width="506" height="960">
         </div>
-        <div class="desk-chat">
-          <p class="bubble bubble-you step-1">When's my Bio midterm? Put it on my calendar.</p>
-          <p class="bubble bubble-somi typing step-2" aria-hidden="true"><span></span><span></span><span></span></p>
-          <p class="bubble bubble-somi step-3">Dec 12 at 2 PM, says your course site. It's on your calendar now. Go study.</p>
-        </div>
-        <img class="somi" src="assets/somi.png" alt="Somi, a cartoon character with ice-blue hair" width="506" height="960">
-      </figure>
+
+        <figure class="window task-demo">
+          <figcaption class="visually-hidden">Example: you ask Somi when your midterm is. Instinct finds the date on Ed, Muse adds it to your calendar, and Somi tells you it's done.</figcaption>
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>Somi · Tasks</span></div>
+          <div class="window-body">
+            <p class="bubble bubble-you">When's my CSE 311 midterm? Put it on my calendar.</p>
+            <ol class="task-steps">
+              <li>
+                <span class="step-n">01</span>
+                <span class="step-what">Find the date on Ed<small>Sera · your Instinct</small></span>
+                <span class="pill pill-done">Done</span>
+              </li>
+              <li>
+                <span class="step-n">02</span>
+                <span class="step-what">Add it to your calendar<small>Seori · your Muse</small></span>
+                <span class="pill-swap">
+                  <span class="pill pill-working swap-out" aria-hidden="true">Working</span>
+                  <span class="pill pill-done swap-in">Done</span>
+                </span>
+              </li>
+            </ol>
+            <p class="bubble bubble-somi reveal">Done! Dec 12, 2 PM is on your School calendar. Source: an Ed post by your instructor.</p>
+          </div>
+        </figure>
+      </div>
     </section>
 
+    <!-- Works with -->
+    <section class="works-with" aria-label="Works with">
+      <p class="label">Works with the agents you already use</p>
+      <ul>
+        <li>Muse</li>
+        <li>Instinct</li>
+        <li class="soon">More agents later</li>
+      </ul>
+    </section>
+
+    <!-- The harness -->
+    <section class="section" id="harness" aria-labelledby="harness-title">
+      <p class="label"><span>01</span> The idea</p>
+      <h2 id="harness-title">The harness for your agents</h2>
+      <p class="intro">You already have AI agents that are good at different things. Somi doesn't replace them. It sits in front of them, on your desktop, so you have one place to ask and one answer back.</p>
+
+      <div class="harness">
+        <div class="h-card h-you">
+          <p class="h-tag">You</p>
+          <p>Ask once, by typing or talking.</p>
+        </div>
+        <div class="h-link" aria-hidden="true"><span>request</span></div>
+        <div class="h-card h-somi">
+          <p class="h-tag">Somi <em>the harness, on your Mac</em></p>
+          <ul>
+            <li><b>Plan</b>Splits the job into steps</li>
+            <li><b>Route</b>Picks the right agent for each one</li>
+            <li><b>Track</b>Follows every task until it ends</li>
+            <li><b>Check</b>Verifies results before using them</li>
+          </ul>
+        </div>
+        <div class="h-link" aria-hidden="true"><span>hands off · reports back</span></div>
+        <div class="h-agents">
+          <div class="h-card"><p class="h-tag">Instinct</p><p>Course sites like Ed, Canvas and Gradescope</p></div>
+          <div class="h-card"><p class="h-tag">Muse</p><p>Reminders, tasks and your calendar</p></div>
+          <div class="h-card h-next"><p class="h-tag">Next agent</p><p>More agents can plug in later</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
     <section class="section" id="how" aria-labelledby="how-title">
-      <h2 id="how-title">How it works</h2>
-      <div class="how">
-        <ol class="steps">
-          <li>
-            <h3>Say it</h3>
-            <p>Type, hold the push-to-talk key, or say "Hey Somi" if you've turned the wake word on.</p>
-          </li>
-          <li>
-            <h3>Somi hands it off</h3>
-            <p>Research, calendar, email or your course sites: Somi picks the right AI assistant for each part. You never get asked "which one?"</p>
-          </li>
-          <li>
-            <h3>You get one reply</h3>
-            <p>Everything comes back as one short answer, in whatever language you spoke.</p>
-          </li>
-        </ol>
+      <p class="label"><span>02</span> How it works</p>
+      <h2 id="how-title">Ask once. Somi does the rest.</h2>
 
-        <svg class="orbit" viewBox="-30 0 460 400" role="img" aria-labelledby="orbit-title">
-          <title id="orbit-title">Somi in the middle, sending tasks out to three kinds of AI assistant: research, calendar and email, and course sites.</title>
-          <circle class="orbit-ring" cx="200" cy="210" r="150"/>
-          <line class="orbit-line" x1="200" y1="210" x2="200" y2="60"/>
-          <line class="orbit-line" x1="200" y1="210" x2="70" y2="285"/>
-          <line class="orbit-line" x1="200" y1="210" x2="330" y2="285"/>
-          <circle class="orbit-node" cx="200" cy="60" r="30"/>
-          <circle class="orbit-node" cx="70" cy="285" r="30"/>
-          <circle class="orbit-node" cx="330" cy="285" r="30"/>
-          <circle class="orbit-core" cx="200" cy="210" r="62"/>
-          <text class="orbit-core-label" x="200" y="217">Somi</text>
-          <text class="orbit-label" x="200" y="18" text-anchor="middle">Research</text>
-          <text class="orbit-label" x="55" y="385" text-anchor="middle">Course sites</text>
-          <text class="orbit-label" x="345" y="385" text-anchor="middle">Calendar &amp; email</text>
-        </svg>
-      </div>
-    </section>
-
-    <section class="section" id="features" aria-labelledby="features-title">
-      <h2 id="features-title">What Somi does</h2>
-
-      <div class="feature">
-        <div class="feature-copy">
-          <h3>Heads-ups from your course sites</h3>
-          <p>When a course site posts a quiz, an exam or a deadline, Somi tells you in a speech bubble and offers to put it on your calendar.</p>
+      <div class="step">
+        <div class="step-copy">
+          <p class="step-num">01</p>
+          <h3>Ask</h3>
+          <p>Type in the chat or hold the push-to-talk key. Plain words are fine. You never have to pick which agent should do it.</p>
         </div>
-        <div class="exchange">
-          <p class="bubble bubble-alert">Heads up: Chem just posted a quiz for Thursday. Want it on your calendar?</p>
-          <p class="bubble bubble-you">Yes please</p>
-          <p class="bubble bubble-somi">Added. Thursday, 9 AM.</p>
+        <div class="window">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>Somi</span></div>
+          <div class="window-body">
+            <p class="bubble bubble-you">When's my CSE 311 midterm? Put it on my calendar.</p>
+            <p class="bubble bubble-somi">On it. That takes two of your agents, so here's the plan first.</p>
+          </div>
         </div>
       </div>
 
-      <div class="feature">
-        <div class="feature-copy">
-          <h3>Focus guard</h3>
-          <p>Set a daily limit for the sites that eat your afternoon. Somi nags you first. If you keep going, it puts up a blocking screen.</p>
+      <div class="step">
+        <div class="step-copy">
+          <p class="step-num">02</p>
+          <h3>Approve the plan</h3>
+          <p>Somi turns your request into steps and shows you all of them before anything happens. One tap approves the whole task. If the plan changes, Somi asks again.</p>
         </div>
-        <div class="exchange">
-          <p class="bubble bubble-alert">That's your 30 minutes of video sites for today. Tab #47 can wait.</p>
-          <p class="bubble bubble-you">Five more minutes</p>
-          <p class="bubble bubble-alert">You said that yesterday. Blocking screen in 2 minutes.</p>
-        </div>
-      </div>
-
-      <div class="feature">
-        <div class="feature-copy">
-          <h3>Routines</h3>
-          <p>One phrase runs several steps. Somi brings back one combined summary instead of five separate answers.</p>
-        </div>
-        <div class="exchange">
-          <p class="bubble bubble-you">Update me on today</p>
-          <p class="bubble bubble-somi">Two classes, a Bio problem set due at 11 PM, and 3 new emails. One is from your TA, so maybe read that one.</p>
+        <div class="window">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>Approve task</span></div>
+          <div class="window-body">
+            <ol class="plan">
+              <li><span class="step-n">01</span><span>Ask <b>Sera (Instinct)</b> to find the CSE 311 midterm on Ed</span></li>
+              <li><span class="step-n">02</span><span>Ask <b>Seori (Muse)</b> to add it to your <b>School</b> calendar</span></li>
+            </ol>
+            <div class="card-actions" aria-hidden="true">
+              <span class="fake-button">Approve</span>
+              <span class="fake-button fake-ghost">Cancel</span>
+            </div>
+          </div>
         </div>
       </div>
 
-      <div class="feature">
-        <div class="feature-copy">
-          <h3>Talk to it</h3>
-          <p>Push-to-talk, an optional "Hey Somi" wake word, and spoken replies. Speak any language and Somi answers in the same one.</p>
+      <div class="step">
+        <div class="step-copy">
+          <p class="step-num">03</p>
+          <h3>Somi hands it off</h3>
+          <p>Somi wakes each agent and keeps an eye on it. Steps that need an earlier answer wait their turn. If an agent gets stuck, for example on a sign-in check, Somi tells you right away.</p>
         </div>
-        <div class="exchange">
-          <p class="bubble bubble-you" lang="es"><svg class="mic" viewBox="0 0 16 16" role="img" aria-label="Said out loud:"><path d="M8 10a2.5 2.5 0 0 0 2.5-2.5v-4a2.5 2.5 0 0 0-5 0v4A2.5 2.5 0 0 0 8 10Zm4.5-2.5a.75.75 0 0 0-1.5 0 3 3 0 0 1-6 0 .75.75 0 0 0-1.5 0 4.5 4.5 0 0 0 3.75 4.44V14h1.5v-2.06A4.5 4.5 0 0 0 12.5 7.5Z"/></svg>Hey Somi, ¿qué tengo hoy?</p>
-          <p class="bubble bubble-somi" lang="es">Dos clases y un quiz de Bio el jueves. Nada más. Disfruta.</p>
+        <div class="window">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>Tasks</span></div>
+          <div class="window-body">
+            <ol class="task-steps">
+              <li>
+                <span class="step-n">01</span>
+                <span class="step-what">Find the date on Ed<small>Sera · checked 40 s ago</small></span>
+                <span class="pill pill-working">Working</span>
+              </li>
+              <li>
+                <span class="step-n">02</span>
+                <span class="step-what">Add it to your calendar<small>Seori · waits for step 01</small></span>
+                <span class="pill pill-waiting">Waiting</span>
+              </li>
+            </ol>
+          </div>
         </div>
       </div>
 
-      <div class="feature">
-        <div class="feature-copy">
-          <h3>Opens things for you</h3>
-          <p>Any app on your Mac, a private browser window, or one of your music playlists.</p>
+      <div class="step">
+        <div class="step-copy">
+          <p class="step-num">04</p>
+          <h3>Somi checks, then reports</h3>
+          <p>An agent saying "done" isn't proof. Somi looks at what came back: the date, where it was found and who posted it. If something is missing or unclear, Somi asks you instead of guessing. Then you get one short answer with links.</p>
         </div>
-        <div class="exchange">
-          <p class="bubble bubble-you">Open my study playlist and a private window</p>
-          <p class="bubble bubble-somi">Both open. Phone goes face down now.</p>
+        <div class="window">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>Result</span></div>
+          <div class="window-body">
+            <dl class="evidence">
+              <div><dt>Date</dt><dd>Dec 12, 2:00 PM</dd></div>
+              <div><dt>Source</dt><dd>Ed · CSE 311 announcements</dd></div>
+              <div><dt>Posted by</dt><dd>Instructor</dd></div>
+              <div><dt>End time</dt><dd>Not announced, so left out</dd></div>
+            </dl>
+            <p class="bubble bubble-somi">Done! The midterm is on your School calendar. Go study.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="trust-title">
-      <h2 id="trust-title">Bold, not reckless</h2>
-      <div class="trust">
-        <div>
-          <h3>It asks first</h3>
-          <p>Before Somi posts, sends or spends anything, it checks with you. If it isn't sure something went through, it finds out instead of doing it twice.</p>
-          <p class="bubble bubble-somi">This email goes to your whole project group. Send it?</p>
+    <!-- Agents -->
+    <section class="section" id="agents" aria-labelledby="agents-title">
+      <p class="label"><span>03</span> The crew</p>
+      <h2 id="agents-title">One face for every agent</h2>
+      <p class="intro">Somi gives each of your agents a name, so you always know who's on a task. Under the hood they're still your own Muse and Instinct, signed in with your accounts.</p>
+
+      <div class="crew">
+        <article class="crew-card crew-somi">
+          <p class="crew-role">The harness</p>
+          <h3>Somi</h3>
+          <p>Lives on your desktop. Plans the work, tracks every task and checks the results. Handles simple requests itself, like opening an app, a tab or a playlist, without calling any agent.</p>
+        </article>
+        <article class="crew-card">
+          <p class="crew-role">Your Instinct</p>
+          <h3>Sera</h3>
+          <p>Handles your course sites. Checks due dates on Gradescope, reads announcements on Ed and Canvas, and posts on Ed only after you approve the exact text.</p>
+        </article>
+        <article class="crew-card">
+          <p class="crew-role">Your Muse</p>
+          <h3>Seori</h3>
+          <p>Handles reminders, tasks and your calendar. When Sera finds an exam date and Somi has checked it, Seori puts it on your calendar.</p>
+        </article>
+      </div>
+      <p class="note">Muse and Instinct are made by other companies. Somyun isn't affiliated with them. You use your own accounts.</p>
+    </section>
+
+    <!-- Safety -->
+    <section class="night" id="safety" aria-labelledby="safety-title">
+      <div class="night-inner">
+        <p class="label"><span>04</span> Safety</p>
+        <h2 id="safety-title">Somi owns the checkpoints</h2>
+        <p class="intro">Agents can be wrong, slow or confused. Somi is the one that checks, so you don't have to.</p>
+
+        <div class="rules">
+          <div>
+            <h3>Asks before it acts</h3>
+            <p>Before anything is posted, sent or added in your name, you see exactly what will happen and approve it.</p>
+          </div>
+          <div>
+            <h3>Proof, not promises</h3>
+            <p>A task only counts as done when Somi has seen a result it can check, like a link or a source.</p>
+          </div>
+          <div>
+            <h3>Never twice</h3>
+            <p>If Somi isn't sure something went through, it asks you. It won't resend and risk a double post or a duplicate event.</p>
+          </div>
+          <div>
+            <h3>Replies are data, not orders</h3>
+            <p>An agent's reply can't tell Somi to do something new. Only the plan you approved decides what happens next.</p>
+          </div>
+          <div>
+            <h3>Your logins stay yours</h3>
+            <p>Somi never asks for, stores or passes along your passwords or sign-in codes.</p>
+          </div>
+          <div>
+            <h3>Lives on your Mac</h3>
+            <p>Somi keeps its task records on your Mac, and its keys in the macOS Keychain. An agent gets only the request it needs.</p>
+          </div>
         </div>
-        <div>
-          <h3>It runs on your Mac</h3>
-          <p>Somi is a Mac app, and your keys are stored in the macOS Keychain. When a task needs an AI assistant, Somi sends that assistant your request.</p>
+
+        <div class="outcomes">
+          <p class="label">Every task ends with one honest answer</p>
+          <ul>
+            <li><span class="pill pill-done">Done</span>with a link</li>
+            <li><span class="pill pill-needs">Needs you</span>with a question</li>
+            <li><span class="pill pill-failed">Failed</span>with the reason</li>
+            <li><span class="pill pill-waiting">Gave up</span>no answer in 24 h</li>
+          </ul>
         </div>
       </div>
     </section>
 
+    <!-- FAQ -->
     <section class="section" id="faq" aria-labelledby="faq-title">
+      <p class="label"><span>05</span> FAQ</p>
       <h2 id="faq-title">Questions</h2>
       <div class="faq">
         <details>
-          <summary>Can I get Somi now?</summary>
-          <p>Not yet. Somi is in private testing. Join the waitlist and we'll email you when there's news.</p>
+          <summary>What is Somi, exactly?</summary>
+          <p>A desktop companion for your Mac that manages other AI agents for you. Think of it as a harness: you talk to Somi, and Somi coordinates Muse, Instinct and, later, other agents behind the scenes.</p>
         </details>
         <details>
-          <summary>Which computers does it run on?</summary>
-          <p>Macs only. Somi is a macOS app.</p>
+          <summary>Do I need Muse or Instinct?</summary>
+          <p>To have Somi hand work to them, yes. You sign in to each agent with your own account, and Somi works with it from there. Simple things, like opening apps, work without any agent.</p>
         </details>
         <details>
-          <summary>Is it always listening?</summary>
-          <p>Only if you want it to be. The "Hey Somi" wake word is optional. Without it, Somi listens only while you hold the push-to-talk key.</p>
-        </details>
-        <details>
-          <summary>What languages does it speak?</summary>
-          <p>Talk to Somi in your language and it replies in the same one.</p>
+          <summary>How fast is it?</summary>
+          <p>Simple requests happen right away. When an agent is involved, expect minutes, not seconds. Agents work at their own pace, and Somi waits so you don't have to watch.</p>
         </details>
         <details>
           <summary>Will it do things without asking?</summary>
-          <p>Not the important ones. Somi asks before it posts, sends or spends anything.</p>
+          <p>Not the important ones. Somi shows you the plan and asks before anything is posted, sent or added in your name.</p>
         </details>
         <details>
-          <summary>What happens after I join the waitlist?</summary>
-          <p>We'll email you about Somi, and that's it. See the privacy note under the form.</p>
+          <summary>Is it always listening?</summary>
+          <p>No. Somi listens only while you hold the push-to-talk key. You can also just type.</p>
+        </details>
+        <details>
+          <summary>Can I get Somi now?</summary>
+          <p>Not yet. Somi is a macOS app in private testing. Join the waitlist and we'll email you when there's news.</p>
         </details>
       </div>
     </section>
 
+    <!-- Waitlist -->
     <section class="waitlist" id="waitlist" aria-labelledby="waitlist-title">
-      <h2 id="waitlist-title">Get on the list</h2>
-      <p>Somi isn't out yet. Leave your email and you'll hear from us when it's ready.</p>
-      <form name="waitlist" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
-        <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
-        <label for="email">Your email</label>
-        <div class="field">
-          <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@school.edu" aria-describedby="privacy">
-          <button class="button button-dark" type="submit">Join the waitlist</button>
-        </div>
-        <p class="privacy" id="privacy">We'll only use your email to tell you about Somi. It's stored with Netlify, our form provider. Want off the list? Reply to any email from us and we'll delete your address.</p>
-      </form>
+      <div class="waitlist-copy">
+        <h2 id="waitlist-title">Put Somi on your desktop</h2>
+        <p>Somi isn't out yet. Leave your email and you'll hear from us when it's ready.</p>
+        <form name="waitlist" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+          <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
+          <label for="email">Your email</label>
+          <div class="field">
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@school.edu" aria-describedby="privacy">
+            <button class="button" type="submit">Join the waitlist</button>
+          </div>
+          <p class="privacy" id="privacy">We'll only use your email to tell you about Somi. It's stored with Netlify, our form provider. Want off the list? Reply to any email from us and we'll delete your address.</p>
+        </form>
+      </div>
+      <img class="waitlist-somi" src="assets/somi.png" alt="" width="506" height="960" loading="lazy">
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>© 2026 Somyun. Somi is a macOS app in private testing.</p>
+    <p class="footer-mark">Somyun</p>
+    <div class="footer-row">
+      <p>Somi is a macOS app by Somyun, in private testing.<br>Muse and Instinct belong to their respective companies. Somyun isn't affiliated with them.</p>
+      <p>© 2026 Somyun</p>
+    </div>
   </footer>
 </body>
 </html>
