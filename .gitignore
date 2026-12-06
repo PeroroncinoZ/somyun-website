@@ -3,3 +3,7 @@
 
 # macOS
 .DS_Store
+
+# Locally installed Claude Code skills (only ponytail is shared)
+.claude/skills/*
+!.claude/skills/ponytail/

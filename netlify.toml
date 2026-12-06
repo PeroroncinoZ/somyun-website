@@ -1,0 +1,6 @@
+# Send visitors on the old Netlify address to the real domain.
+[[redirects]]
+  from = "https://somyun.netlify.app/*"
+  to = "https://somyunai.com/:splat"
+  status = 301
+  force = true
